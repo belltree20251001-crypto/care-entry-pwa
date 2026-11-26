@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "CARE ENTRY 学生・求職者向け",
+  "short_name": "CARE ENTRY",
+  "description": "介護業界の学生・求職者向け情報ページ",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5fff7",
+  "theme_color": "#16834a",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
